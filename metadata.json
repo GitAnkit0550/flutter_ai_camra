@@ -1,0 +1,12 @@
+{
+  "name": "Lumina AI Camera",
+  "description": "Professional AI-powered camera and photo enhancement application with real-time filters and smart processing.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Image Processing",
+    "Real-time Filters",
+    "Smart Enhancement"
+  ]
+}
